@@ -18,9 +18,7 @@ I make small, sharp tools I use every day: side panels and meters for coding age
 **Agents**
 
 [advisor-live](https://github.com/iskerwin/advisor-live) — live side pane of the advisor's calls and latency in Claude Code<br>
-[agents-usage](https://github.com/iskerwin/agents-usage) — menu bar quota, cost and running tasks for Claude Code, Codex & Grok<br>
-[agents-meter](https://github.com/iskerwin/agents-meter) — the Python library behind it<br>
-[rex-agents](https://github.com/iskerwin/rex-agents) — the same, as a Rex side panel
+[agents-meter](https://github.com/iskerwin/agents-meter) — quota, cost and running tasks for Claude Code, Codex & Grok: a Python library, a menu bar app and a Rex side panel
 
 </td>
 <td width="50%" valign="top">
