@@ -37,7 +37,7 @@ I make small, sharp tools I use every day: side panels and meters for coding age
 
 [zsh-remote](https://github.com/iskerwin/zsh-remote) — SSH, SFTP, Telnet & FTP hosts in fzf pickers<br>
 [zsh-ui](https://github.com/iskerwin/zsh-ui) — one look for all your zsh tools<br>
-[command-finder](https://github.com/iskerwin/command-finder) — fzf picker for your own aliases and functions<br>
+[zsh-launcher](https://github.com/iskerwin/zsh-launcher) — fzf picker for your own aliases and functions<br>
 [tinge](https://github.com/iskerwin/tinge) — regex highlighting for network device consoles
 
 </td>
